@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
@@ -50,6 +51,28 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: Site/dist
+
+      # deploy-pages looks the artifact up once, and the artifact service can
+      # list it a few seconds after the upload has already been finalized.
+      # Wait until the run's artifact is visible before deploying.
+      # Upstream: https://github.com/actions/deploy-pages/issues/451
+      - name: Wait for Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+        run: |
+          for attempt in $(seq 1 20); do
+            count=$(gh api "repos/${REPO}/actions/runs/${RUN_ID}/artifacts?name=github-pages" --jq '.total_count')
+            if [ "${count:-0}" -ge 1 ]; then
+              echo "github-pages artifact is visible (attempt ${attempt})."
+              exit 0
+            fi
+            echo "Artifact not listed yet (attempt ${attempt}/20); retrying in 3s."
+            sleep 3
+          done
+          echo "github-pages artifact never became visible." >&2
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
