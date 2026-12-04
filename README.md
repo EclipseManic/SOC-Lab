@@ -1,14 +1,33 @@
-# Hybrid-Cloud SOC & Threat Engineering Lab
-### 7-Node Hybrid Network, 74-Minute Attack Campaign, Multi-Sensor Detection & Incident Investigation
+<div align="center">
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11+"/>
+  <img src="https://img.shields.io/badge/SIEM-Wazuh%204.14-3A9BDC?style=for-the-badge&amp;logo=wazuh&amp;logoColor=white" alt="Wazuh SIEM"/>
+  <img src="https://img.shields.io/badge/NIDS-Suricata%208.0-EF6B00?style=for-the-badge" alt="Suricata NIDS"/>
+  <img src="https://img.shields.io/badge/SOAR-TheHive%205.7.5-6A4C93?style=for-the-badge" alt="TheHive SOAR"/>
+  <img src="https://img.shields.io/badge/ATT%26CK-20%20stages%20%C2%B7%2074%20min-critical?style=for-the-badge&amp;logo=mitre&amp;logoColor=white" alt="MITRE ATT&amp;CK"/>
+  <br/>
+  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/hosts-7%20VMs-informational?style=for-the-badge" alt="7 virtual machines"/>
+  <a href="https://soc-lab.eclipsemanic.me/"><img src="https://img.shields.io/badge/status-live%20dashboard-brightgreen?style=for-the-badge" alt="Live dashboard"/></a>
+</div>
 
-**Author:** Manichand Gupta ([@EclipseManic](https://github.com/EclipseManic))  
-**Project Timeline:** July 2026 – October 2026 (4-Month Full-Lifecycle Build, Attack Simulation & Investigation)  
-**Core Focus:** Hybrid Cloud Architecture · Red Team Attack Simulation · Detection Engineering · Hands-On SOC Triage & Incident Response  
-**Live Interactive Dashboard:** <https://soc-lab.eclipsemanic.me/>  
-**Portfolio:** the full map of my SOC, detection, OSINT and analyst-tooling work is on my [GitHub profile](https://github.com/EclipseManic).
+<br/>
 
-[![SOC Lab Complete Architecture](06-Resources/diagrams/SOC_Lab_Architecture.png)](06-Resources/diagrams/SOC_Lab_Architecture.png)
-*Figure 1: Complete hybrid-cloud architecture connecting on-premise victim and attacker subnets to Azure cloud SIEM and SOAR servers over an encrypted WireGuard tunnel.*
+<div align="center">
+  <h1>🧪 Hybrid-Cloud SOC &amp; Threat Engineering Lab</h1>
+  <p><strong>Seven nodes. A 74-minute, 20-stage intrusion. Multi-sensor detection, SOAR triage, and a full investigation.</strong><br/>
+  Built, attacked, detected, and closed end to end — every claim backed by telemetry, screenshots, and a case file.</p>
+</div>
+
+<div align="center">
+  <a href="https://soc-lab.eclipsemanic.me/">
+    <img src="06-Resources/diagrams/SOC_Lab_Architecture.png" alt="SOC Lab architecture" width="900"/>
+  </a>
+  <br/>
+  <sub><b>Figure 1.</b> Hybrid-cloud architecture: on-prem victim and attacker subnets joined to Azure-hosted SIEM and SOAR over an encrypted WireGuard tunnel.</sub>
+</div>
+
+**Author:** Manichand Gupta ([@EclipseManic](https://github.com/EclipseManic)) · **Timeline:** July – October 2026 · **Focus:** hybrid-cloud architecture, attack simulation, detection engineering, SOC triage
+**Live dashboard:** <https://soc-lab.eclipsemanic.me/> · **Portfolio:** [github.com/EclipseManic](https://github.com/EclipseManic)
 
 ---
 
